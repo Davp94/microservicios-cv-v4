@@ -1,0 +1,17 @@
+server:
+  port: 8091
+  servlet:
+    context-path: /audit-service   
+spring:
+  application:
+    name: audit-service
+  mongodb:
+    uri: mongodb+srv://blumbit_mongo:Xvl6kliGSeih0NSW@clustermongo.oumji7s.mongodb.net/?appName=ClusterMongo
+    database: audit_db 
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    register-with-eureka: true   
+  instance:
+    hostname: localhost           
